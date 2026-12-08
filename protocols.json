@@ -1,0 +1,423 @@
+{
+  "poll_interval_secs": 60,
+  "low_battery_threshold": 20,
+  "hover_refresh_cooldown_secs": 15,
+  "hover_delay_ms": 0,
+  "custom_names": {
+    "usb:3554:FA09": "AULA F87 PRO",
+    "usb:41E4:2116": "MCHOSE Ace68电竞版",
+    "usb:5253:1021": "MCHOSE A7 Pro"
+  },
+  "rules": [
+    {
+      "name": "迈从 MCHOSE V2 无线鼠标 (5253:1021 A7 Pro 等)",
+      "enabled": true,
+      "vid": "0x5253",
+      "pid": "0x1021",
+      "usage_page": "0xFF01",
+      "usage": "0x0001",
+      "interface": 2,
+      "product_contains": null,
+      "device_type": "mouse",
+      "display_name": null,
+      "connection_hint": "2.4g",
+      "method": "set_get_feature",
+      "report_id": "0x11",
+      "request_hex": "11 F9",
+      "frame_length": 21,
+      "pad_byte": "0xFF",
+      "checksum": null,
+      "delay_ms": 90,
+      "timeout_ms": 300,
+      "retries": 3,
+      "response_xor": "0xFF",
+      "response_xor_start": 2,
+      "response_match": [
+        {
+          "offset": 0,
+          "value": "0x11"
+        },
+        {
+          "offset": 1,
+          "value": "0xF9"
+        }
+      ],
+      "validate_u16_le": {
+        "offset": 2,
+        "allowed": [
+          "0x5253",
+          "0x3837"
+        ]
+      },
+      "reject_request_echo": true,
+      "battery_offset": 11,
+      "battery_mask": null,
+      "battery_max": 100,
+      "zero_means_sleeping": true,
+      "linked_flag": {
+        "offset": 10,
+        "mask": "0x08"
+      },
+      "mode_field": {
+        "offset": 10,
+        "mask": "0x07",
+        "wired_value": 0,
+        "wireless_24g_value": 1,
+        "bluetooth_value": 2
+      },
+      "charging": {
+        "offset": 12,
+        "shift": 0,
+        "mask": null,
+        "charging_values": [
+          1
+        ],
+        "full_values": [
+          2
+        ]
+      },
+      "alt_response": null,
+      "model_id_offset": 4
+    },
+    {
+      "name": "迈从 MCHOSE V2 无线鼠标接收器 (5253:1020 L7/M7/K7 Ultra)",
+      "enabled": true,
+      "vid": "0x5253",
+      "pid": "0x1020",
+      "usage_page": "0xFF01",
+      "usage": "0x0001",
+      "interface": 2,
+      "product_contains": null,
+      "device_type": "mouse",
+      "display_name": null,
+      "connection_hint": "2.4g",
+      "method": "set_get_feature",
+      "report_id": "0x11",
+      "request_hex": "11 F9",
+      "frame_length": 21,
+      "pad_byte": "0xFF",
+      "checksum": null,
+      "delay_ms": 90,
+      "timeout_ms": 300,
+      "retries": 3,
+      "response_xor": "0xFF",
+      "response_xor_start": 2,
+      "response_match": [
+        {
+          "offset": 0,
+          "value": "0x11"
+        },
+        {
+          "offset": 1,
+          "value": "0xF9"
+        }
+      ],
+      "validate_u16_le": {
+        "offset": 2,
+        "allowed": [
+          "0x5253",
+          "0x3837"
+        ]
+      },
+      "reject_request_echo": true,
+      "battery_offset": 11,
+      "battery_mask": null,
+      "battery_max": 100,
+      "zero_means_sleeping": true,
+      "linked_flag": {
+        "offset": 10,
+        "mask": "0x08"
+      },
+      "mode_field": {
+        "offset": 10,
+        "mask": "0x07",
+        "wired_value": 0,
+        "wireless_24g_value": 1,
+        "bluetooth_value": 2
+      },
+      "charging": {
+        "offset": 12,
+        "shift": 0,
+        "mask": null,
+        "charging_values": [
+          1
+        ],
+        "full_values": [
+          2
+        ]
+      },
+      "alt_response": null,
+      "model_id_offset": 4
+    },
+    {
+      "name": "迈从 MCHOSE V2 2.4G 接收器 (3837:100B A7 V2 系列)",
+      "enabled": true,
+      "vid": "0x3837",
+      "pid": "0x100B",
+      "usage_page": "0xFF01",
+      "usage": "0x0001",
+      "interface": 2,
+      "product_contains": null,
+      "device_type": "mouse",
+      "display_name": null,
+      "connection_hint": "2.4g",
+      "method": "set_get_feature",
+      "report_id": "0x11",
+      "request_hex": "11 F9",
+      "frame_length": 21,
+      "pad_byte": "0xFF",
+      "checksum": null,
+      "delay_ms": 90,
+      "timeout_ms": 300,
+      "retries": 3,
+      "response_xor": "0xFF",
+      "response_xor_start": 2,
+      "response_match": [
+        {
+          "offset": 0,
+          "value": "0x11"
+        },
+        {
+          "offset": 1,
+          "value": "0xF9"
+        }
+      ],
+      "validate_u16_le": {
+        "offset": 2,
+        "allowed": [
+          "0x5253",
+          "0x3837"
+        ]
+      },
+      "reject_request_echo": true,
+      "battery_offset": 11,
+      "battery_mask": null,
+      "battery_max": 100,
+      "zero_means_sleeping": true,
+      "linked_flag": {
+        "offset": 10,
+        "mask": "0x08"
+      },
+      "mode_field": {
+        "offset": 10,
+        "mask": "0x07",
+        "wired_value": 0,
+        "wireless_24g_value": 1,
+        "bluetooth_value": 2
+      },
+      "charging": {
+        "offset": 12,
+        "shift": 0,
+        "mask": null,
+        "charging_values": [
+          1
+        ],
+        "full_values": [
+          2
+        ]
+      },
+      "alt_response": null,
+      "model_id_offset": 4
+    },
+    {
+      "name": "狼蛛 AULA / 迈从 Compx 2.4G 无线键盘 (3554:FA09)",
+      "enabled": true,
+      "vid": "0x3554",
+      "pid": "0xFA09",
+      "usage_page": "0xFF02",
+      "usage": "0x0002",
+      "interface": 1,
+      "product_contains": "2.4G Wireless Receiver",
+      "device_type": "keyboard",
+      "display_name": "2.4G 无线机械键盘",
+      "connection_hint": "2.4g",
+      "method": "write_read",
+      "report_id": "0x13",
+      "request_hex": "13 4A 01",
+      "frame_length": 20,
+      "pad_byte": "0x00",
+      "checksum": "sum8",
+      "delay_ms": 20,
+      "timeout_ms": 450,
+      "retries": 2,
+      "response_xor": null,
+      "response_xor_start": 0,
+      "response_match": [
+        {
+          "offset": 0,
+          "value": "0x13"
+        },
+        {
+          "offset": 1,
+          "value": "0x4A"
+        },
+        {
+          "offset": 2,
+          "value": "0x01"
+        },
+        {
+          "offset": 3,
+          "value": "0x00"
+        }
+      ],
+      "validate_u16_le": null,
+      "reject_request_echo": true,
+      "battery_offset": 5,
+      "battery_mask": null,
+      "battery_max": 100,
+      "zero_means_sleeping": true,
+      "linked_flag": null,
+      "mode_field": null,
+      "charging": {
+        "offset": 6,
+        "shift": 4,
+        "mask": "0x0F",
+        "charging_values": [
+          1
+        ],
+        "full_values": []
+      },
+      "alt_response": {
+        "response_match": [
+          {
+            "offset": 0,
+            "value": "0x13"
+          },
+          {
+            "offset": 1,
+            "value": "0x0A"
+          },
+          {
+            "offset": 5,
+            "value": "0x05"
+          }
+        ],
+        "battery_offset": 6,
+        "charging": {
+          "offset": 7,
+          "shift": 4,
+          "mask": "0x0F",
+          "charging_values": [
+            1
+          ],
+          "full_values": []
+        }
+      },
+      "model_id_offset": null
+    },
+    {
+      "name": "狼蛛 AULA V9Pro+ 无线鼠标 (320F:22BA)",
+      "enabled": true,
+      "vid": "0x320F",
+      "pid": "0x22BA",
+      "usage_page": "0xFF1C",
+      "usage": "0x0092",
+      "interface": 1,
+      "product_contains": "AULA-V9Pro+",
+      "device_type": "mouse",
+      "display_name": "AULA V9Pro+",
+      "connection_hint": "2.4g",
+      "method": "write_read",
+      "report_id": "0x04",
+      "request_hex": "04 00 00 1A 00",
+      "frame_length": 64,
+      "pad_byte": "0x00",
+      "checksum": null,
+      "delay_ms": 20,
+      "timeout_ms": 350,
+      "retries": 2,
+      "response_xor": null,
+      "response_xor_start": 0,
+      "response_match": [
+        {
+          "offset": 0,
+          "value": "0x04"
+        },
+        {
+          "offset": 1,
+          "value": "0x00"
+        },
+        {
+          "offset": 2,
+          "value": "0x00"
+        },
+        {
+          "offset": 3,
+          "value": "0x1A"
+        }
+      ],
+      "validate_u16_le": null,
+      "reject_request_echo": true,
+      "battery_offset": 8,
+      "battery_mask": null,
+      "battery_max": 100,
+      "zero_means_sleeping": true,
+      "linked_flag": null,
+      "mode_field": null,
+      "charging": {
+        "offset": 9,
+        "shift": 0,
+        "mask": null,
+        "charging_values": [
+          1
+        ],
+        "full_values": []
+      },
+      "alt_response": null,
+      "model_id_offset": null
+    },
+    {
+      "name": "狼蛛 AULA F87ProV2 无线键盘 (0C45:FEFE)",
+      "enabled": true,
+      "vid": "0x0C45",
+      "pid": "0xFEFE",
+      "usage_page": "0xFF60",
+      "usage": "0x0061",
+      "interface": 3,
+      "product_contains": "AULA F87ProV2D Dongle",
+      "device_type": "keyboard",
+      "display_name": "AULA F87ProV2",
+      "connection_hint": "2.4g",
+      "method": "write_read",
+      "report_id": "0x00",
+      "request_hex": "00 AA 10 18 00",
+      "frame_length": 33,
+      "pad_byte": "0x00",
+      "checksum": null,
+      "delay_ms": 20,
+      "timeout_ms": 350,
+      "retries": 2,
+      "response_xor": null,
+      "response_xor_start": 0,
+      "response_match": [
+        {
+          "offset": 1,
+          "value": "0x55"
+        },
+        {
+          "offset": 2,
+          "value": "0x10"
+        },
+        {
+          "offset": 3,
+          "value": "0x18"
+        },
+        {
+          "offset": 4,
+          "value": "0x00"
+        }
+      ],
+      "validate_u16_le": null,
+      "reject_request_echo": true,
+      "battery_offset": 26,
+      "battery_mask": null,
+      "battery_max": 100,
+      "zero_means_sleeping": true,
+      "linked_flag": null,
+      "mode_field": null,
+      "charging": null,
+      "alt_response": null,
+      "model_id_offset": null
+    }
+  ]
+}

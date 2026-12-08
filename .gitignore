@@ -1,0 +1,14 @@
+# Rust build output
+/target/
+**/*.rs.bk
+*.pdb
+
+# Runtime generated files
+hid_report.txt
+self_test_status.txt
+
+# OS / editor
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
